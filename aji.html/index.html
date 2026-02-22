@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSS Mathematics Learning</title>
+<link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#ff0000;
+}
+
+header{
+    background:#ff6e6e;
+    color:rgb(3, 18, 69);
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#ff6e6e;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+    padding:10px;
+}
+
+nav button{
+    border:none;
+    padding:10px 15px;
+    font-weight:bold;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+nav button:hover{
+    background:#493500;
+}
+
+.container{
+    padding:20px;
+}
+
+.section{
+    display:none;
+}
+
+.box{
+    background:#ff6e6e;
+    padding:35px;
+    margin-top:15px;
+    border-radius:6px;
+    box-shadow:#ff0000;
+}
+.lgn:hover{
+    background:#493500;
+}
+
+.topic{
+    color:#493500;
+    cursor:pointer;
+    margin:6px 0;
+}
+
+.img{
+    height: 90px;
+    width: 90px;
+}
+
+footer{
+    background:#ff6e6e;
+    color:rgb(0, 0, 0);
+    text-align:center;
+    padding:10px;
+    margin-top:30px;
+}
+
+input, button{
+    padding:8px;
+    margin-top:5px;
+    width:100%;
+}
+
+@media(max-width:600px){
+    nav button{width:100%;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div><img src="c:\Users\Administrator\Desktop\aji.html\IMAGES\logo.png" alt="" class="img"></div>
+<h1>Mathematics Learning Platform📐📏📊</h1>
+<p>SSS1 • SSS2 • SSS3 (COMBINED TOGETHER)</p>
+</header>
+
+<nav>
+<button onclick="showSection('home')">Home</button>
+<button onclick="showSection('classes')">Classes</button>
+<!--<button onclick="showSection('videos')">Videos</button>-->
+<button onclick="showSection('quiz')">Quiz</button>
+<button onclick="showSection('login')">Login</button>
+</nav>
+
+<div class="container">
+
+<!-- HOME -->
+<div id="home" class="section">
+<div class="box">
+<h2>Welcome</h2>
+<p>This platform helps secondary school students learn Mathematics easily with lessons, videos, and quizzes.</p>
+</div>
+</div>
+
+<!-- CLASSES -->
+<div id="classes" class="section">
+<div class="box">
+<h2>SSS Mathematics Topics</h2>
+
+<strong>TOPICS:</strong>
+<p class="topic"><a href="">NUMBER BASES</a>
+<br>
+      <a href="">FRACTIONS.DECIMALS.PERCENTAGES.</a>
+      <br>
+      <a href="">APPROXIMATION AND ERRORS</a>
+      <br>
+      <a href="">INDICES.LOGARITHIMS.STANDERD FORM.</a>
+      <br>
+      <a href="">ALGEBRA</a>
+      <br>
+      <a href="">SURD</a>
+      <br>
+      <a href="">PERMUTATION AND COMBINATION</a>
+      <br>
+      <a href="">PROBABILITY</a>
+      <br>
+      <a href="">MATRICES</a>
+      <br>
+      <a href="">INTEGRATION</a>
+      <br>
+      <a href="">DIFFERENCIATION</a>
+        <br>
+      <a href="">TRIGONOMETRY</a>
+      <br>
+      <a href="">CIRCLE GEOMETRY</a>
+      <br>
+      <a href="">SETS</a>
+      <br>
+      <a href="">MODULAR ARITHMETICS</a>
+      <br>
+      <a href="">ARITHMETIC AND GEOEMTRIC PROGRESSION</a>
+      <br>
+      <a href="">LATITUDE AND LONGITUDE</a>
+      <br>
+      <a href="">BEARING AND DISTANCE</a>
+      <br>
+      <a href="">MAPING AND FUNCTION</a>
+      <br>
+      <a href="">ARITHMETICS OF FINANCE</a>
+      <br>
+      <a href="">STATISTICS</a>
+      <br>
+      <a href="">MENSURATION</a>
+      <br>
+      <a href="">PAST QUESTIONS</a>
+      <br>
+      <a href="">ANSWERS TO PAST QUESTIONS</a>
+</p>
+</div>
+</div>
+
+<!-- VIDEOS -->
+<!--<div id="videos" class="section">
+<div class="box">
+<h2>Video Lesson</h2>
+<p>Algebra – Solving Linear Equations</p>
+<iframe width="100%" height="315"
+src="https://www.youtube.com/embed/0EnklHkVKXI"
+title="Math Video" allowfullscreen></iframe>
+</div>
+</div>-->
+
+<!-- QUIZ -->
+<div id="quiz" class="section">
+<div class="box">
+<h2>Quick Quiz</h2>
+<p>1. Solve: 2x + 4 = 10</p>
+<button onclick="checkAnswer(1)">x = 3</button><br><br>
+<button onclick="checkAnswer(2)">x = 5</button>
+<p id="result"></p>
+</div>
+</div>
+
+<!-- LOGIN -->
+<div id="login" class="section">
+<div class="box">
+<h2>Student Login</h2>
+<input type="text" placeholder="Username">
+<input type="password" placeholder="Password">
+<button onclick="alert('Login system is a demo')" class="lgn">Login</button>
+</div>
+</div>
+
+</div>
+
+<footer>
+© 2026 Mathematics Learning Website
+</footer>
+
+<script>
+function showSection(id){
+    let sections=document.querySelectorAll('.section');
+    sections.forEach(s=>s.style.display='none');
+    document.getElementById(id).style.display='block';
+}
+
+function checkAnswer(choice){
+    let result=document.getElementById("result");
+    if(choice===2){
+        result.innerHTML="❌ Try again.";
+    }else{
+        result.innerHTML="✅ Correct! Well done.";
+    }
+}
+
+showSection('home');
+</script>
+
+</body>
+</html>

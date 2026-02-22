@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>1pg</title>
+      <style>
+            .back{
+                  border: solid blue;
+                  background-color: aqua;
+                  color: azure;
+                  margin-bottom:50px ;
+                  margin-right: 100px;
+                  margin-left: 100px;
+                  border-radius: 20px;
+            }
+            .next{
+                  border: solid blue;
+                  background-color: aqua;
+                  color: azure;
+                  margin-bottom:50px ;
+                  margin-right: 100px;
+                  margin-left: 100px;
+                  border-radius: 20px;
+            }
+      </style>
+</head>
+<body>
+      <center><img src="IMG_20260201_104917.jpg"  id="changeimg" width="300px"/></center>
+      <center><div class="bn"><button class="back" onclick="back()" id="back"><h1>⬅</h1></button>
+            <button class="next" id="next"onclick="next()"><h1>➡</h1></button></div></center>
+
+            
+      <script>
+            let imgcnt;
+            function back(){
+                  imgcnt--;
+                  document.getElementById("changeimg").src="IMG_20260201_104917.jpg"
+            }
+            function next(){
+                  imgcnt++;
+                  document.getElementById("changeimg").src="IMG_20260201_104917.jpg"
+            }
+      </script>
+</body>
+</html>
